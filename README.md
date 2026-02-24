@@ -1,4 +1,4 @@
-# HTTP Log Analyzer
+# Automated System Health Monitor
 
 ### Overview
 
@@ -101,4 +101,5 @@ docker run --rm -v "$(pwd)":/app http-log-analyzer bash /app/run-tests.sh
 
 
 ---
+
 
